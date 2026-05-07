@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dzh_primary">#E65100</color> <!-- Deep Orange 900 -->
+    <color name="dzh_primary_variant">#BF360C</color> <!-- Deep Orange 900 Variant -->
+    <color name="dzh_on_primary">#FFFFFFFF</color>
+    <color name="dzh_secondary">#FF8F00</color> <!-- Amber 800 -->
+    <color name="dzh_secondary_variant">#FF6F00</color> <!-- Amber 900 -->
+    <color name="dzh_on_secondary">#FF000000</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dzh_background">#FFF3E0</color> <!-- Very Light Orange -->
+</resources>

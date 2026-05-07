@@ -1,0 +1,7 @@
+com.example.dzh.app-pngs-0 /Users/himani/AndroidStudioProjects/DZH/app/build/generated/res/pngs/debug
+com.example.dzh.app-updated_navigation_xml-1 /Users/himani/AndroidStudioProjects/DZH/app/build/generated/updated_navigation_xml/debug
+com.example.dzh.app-packageDebugResources-2 /Users/himani/AndroidStudioProjects/DZH/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.dzh.app-packageDebugResources-3 /Users/himani/AndroidStudioProjects/DZH/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.dzh.app-debug-4 /Users/himani/AndroidStudioProjects/DZH/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.example.dzh.app-debug-5 /Users/himani/AndroidStudioProjects/DZH/app/src/debug/res
+com.example.dzh.app-main-6 /Users/himani/AndroidStudioProjects/DZH/app/src/main/res

@@ -1,0 +1,4 @@
+#Sat Apr 25 16:42:05 SGT 2026
+base.0=/Users/himani/AndroidStudioProjects/DZH/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

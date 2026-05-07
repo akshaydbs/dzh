@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.1.1" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.3.1 is available: 9.4.1">
+        <fix-replace
+            description="Update to 9.4.1"
+            oldString="9.3.1"
+            replacement="9.4.1"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/wrapper/gradle-wrapper.properties"
+            line="5"
+            column="17"
+            startOffset="198"
+            endLine="5"
+            endColumn="80"
+            endOffset="261"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.1.1 is available: 9.2.0">
+        <fix-replace
+            description="Replace with 9.2.0"
+            family="Update versions"
+            oldString="9.1.1"
+            replacement="9.2.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.2.0"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.core:core-ktx than 1.10.1 is available: 1.18.0">
+        <fix-replace
+            description="Change to 1.18.0"
+            family="Update versions"
+            oldString="1.10.1"
+            replacement="1.18.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/libs.versions.toml"
+            line="3"
+            column="11"
+            startOffset="35"
+            endLine="3"
+            endColumn="19"
+            endOffset="43"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0">
+        <fix-replace
+            description="Change to 1.3.0"
+            family="Update versions"
+            oldString="1.1.5"
+            replacement="1.3.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/libs.versions.toml"
+            line="5"
+            column="16"
+            startOffset="76"
+            endLine="5"
+            endColumn="23"
+            endOffset="83"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0">
+        <fix-replace
+            description="Change to 3.7.0"
+            family="Update versions"
+            oldString="3.5.1"
+            replacement="3.7.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/libs.versions.toml"
+            line="6"
+            column="16"
+            startOffset="99"
+            endLine="6"
+            endColumn="23"
+            endOffset="106"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.6.1 is available: 1.7.1">
+        <fix-replace
+            description="Change to 1.7.1"
+            family="Update versions"
+            oldString="1.6.1"
+            replacement="1.7.1"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/libs.versions.toml"
+            line="7"
+            column="13"
+            startOffset="119"
+            endLine="7"
+            endColumn="20"
+            endOffset="126"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of com.google.android.material:material than 1.10.0 is available: 1.13.0">
+        <fix-replace
+            description="Change to 1.13.0"
+            family="Update versions"
+            oldString="1.10.0"
+            replacement="1.13.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/DZH/gradle/libs.versions.toml"
+            line="8"
+            column="12"
+            startOffset="138"
+            endLine="8"
+            endColumn="20"
+            endOffset="146"/>
+    </incident>
+
+    <incident
+        id="GetInstance"
+        severity="warning"
+        message="ECB encryption mode should not be used (was &quot;AES/ECB/PKCS5Padding&quot;)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/dzh/ChallengeService.kt"
+            line="71"
+            column="41"
+            startOffset="2892"
+            endLine="71"
+            endColumn="63"
+            endOffset="2914"/>
+    </incident>
+
+    <incident
+        id="GetInstance"
+        severity="warning"
+        message="ECB encryption mode should not be used (was &quot;AES/ECB/PKCS5Padding&quot;)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/dzh/ChallengeService.kt"
+            line="79"
+            column="41"
+            startOffset="3278"
+            endLine="79"
+            endColumn="63"
+            endOffset="3300"/>
+    </incident>
+
+    <incident
+        id="ExportedService"
+        severity="warning"
+        message="Exported service does not require permission">
+        <fix-alternatives>
+            <fix-attribute
+                description="Set permission"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="permission"
+                value="TODO"
+                point="4"
+                mark="0"/>
+            <fix-attribute
+                description="Set exported=&quot;false&quot;"
+                namespace="http://schemas.android.com/apk/res/android"
+                attribute="exported"
+                value="false"/>
+        </fix-alternatives>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="15"
+            column="10"
+            startOffset="558"
+            endLine="15"
+            endColumn="17"
+            endOffset="565"/>
+    </incident>
+
+    <incident
+        id="HardcodedText"
+        severity="warning"
+        message="Hardcoded string &quot;DZH App&quot;, should use `@string` resource">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="13"
+            column="9"
+            startOffset="511"
+            endLine="13"
+            endColumn="31"
+            endOffset="533"/>
+    </incident>
+
+</incidents>

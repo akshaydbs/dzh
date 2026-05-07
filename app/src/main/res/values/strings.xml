@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">DZH</string>
+    <string name="status_locked">Status: Locked</string>
+    <string name="status_ready_backend">Status: Ready for Backend Login</string>
+    <string name="waiting_challenge">Waiting for challenge…</string>
+    <string name="waiting_handshake">Waiting for handshake…</string>
+    <string name="waiting_data">Waiting for data…</string>
+    <string name="auth_result_title">Authentication Result</string>
+    <string name="label_session_challenge">SESSION CHALLENGE (DZH)</string>
+    <string name="label_decrypted_auth">DECRYPTED AUTH CODE (TMRW)</string>
+    <string name="label_encrypted_data">ENCRYPTED DATA (BASE64)</string>
+    <string name="na">N/A</string>
+</resources>

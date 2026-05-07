@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color dzh_background
+color dzh_on_primary
+color dzh_on_secondary
+color dzh_primary
+color dzh_primary_variant
+color dzh_secondary
+color dzh_secondary_variant
+color white
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+id appBarLayout
+id challengeTextView
+id decryptedTextView
+id encryptedTextView
+id main
+id statusTextView
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.DZH
+xml backup_rules
+xml data_extraction_rules
