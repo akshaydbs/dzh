@@ -41,7 +41,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Status: Locked"
+                android:text="@string/status_locked"
                 android:textColor="@color/black"
                 android:textSize="14sp" />
 
@@ -49,7 +49,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Authentication Result"
+                android:text="@string/auth_result_title"
                 android:textColor="@color/black"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -64,7 +64,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="SESSION CHALLENGE (DZH)"
+                android:text="@string/label_session_challenge"
                 android:textColor="#757575"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -75,7 +75,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:layout_marginBottom="16dp"
-                android:text="Waiting for challenge..."
+                android:text="@string/waiting_challenge"
                 android:textColor="@color/black"
                 android:textSize="16sp"
                 android:fontFamily="monospace"/>
@@ -83,7 +83,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="DECRYPTED AUTH CODE (TMRW)"
+                android:text="@string/label_decrypted_auth"
                 android:textColor="#757575"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -94,7 +94,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
                 android:layout_marginBottom="20dp"
-                android:text="Waiting for data..."
+                android:text="@string/waiting_data"
                 android:textColor="@color/dzh_primary"
                 android:textSize="24sp"
                 android:textStyle="bold" />
@@ -103,7 +103,7 @@
                 android:visibility="gone"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="ENCRYPTED DATA (BASE64)"
+                android:text="@string/label_encrypted_data"
                 android:textColor="#757575"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -116,7 +116,7 @@
                 android:layout_marginTop="4dp"
                 android:background="#F0F0F0"
                 android:padding="12dp"
-                android:text="N/A"
+                android:text="@string/na"
                 android:textColor="#424242"
                 android:textSize="14sp"
                 android:fontFamily="monospace"/>

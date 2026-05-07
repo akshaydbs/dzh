@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.dzh.app-mergeDebugResources-28:/values-sw600dp-v13/values-sw600dp-v13.xml",
+            "outputFile": "com.example.dzh.app-mergeDebugResources-29:/values-sw600dp-v13/values-sw600dp-v13.xml",
             "map": [
                 {
-                    "source": "/Users/himani/.gradle/caches/9.3.1/transforms/ef0323ee2cf3b39cbdb02c9f8744a171/transformed/material-1.10.0/res/values-sw600dp-v13/values-sw600dp-v13.xml",
+                    "source": "/Users/himani/.gradle/caches/9.3.1/transforms/01debabfb164f5b3de27d5712738c883/transformed/material-1.10.0/res/values-sw600dp-v13/values-sw600dp-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,10,11,12,13,14",
                         "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
@@ -23,7 +23,7 @@
                     }
                 },
                 {
-                    "source": "/Users/himani/.gradle/caches/9.3.1/transforms/c9ac58c2daf097eb134e1530efa276f7/transformed/appcompat-1.6.1/res/values-sw600dp-v13/values-sw600dp-v13.xml",
+                    "source": "/Users/himani/.gradle/caches/9.3.1/transforms/9a5a53d903cfd5a0bd6787cce21ffb6d/transformed/appcompat-1.6.1/res/values-sw600dp-v13/values-sw600dp-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",

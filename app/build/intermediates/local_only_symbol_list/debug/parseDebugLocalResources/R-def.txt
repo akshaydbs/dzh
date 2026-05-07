@@ -21,6 +21,16 @@ layout activity_main
 mipmap ic_launcher
 mipmap ic_launcher_round
 string app_name
+string auth_result_title
+string label_decrypted_auth
+string label_encrypted_data
+string label_session_challenge
+string na
+string status_locked
+string status_ready_backend
+string waiting_challenge
+string waiting_data
+string waiting_handshake
 style Theme.DZH
 xml backup_rules
 xml data_extraction_rules

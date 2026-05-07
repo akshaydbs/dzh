@@ -27,6 +27,7 @@ We use `IChallengeService.aidl` to facilitate an Elliptic Curve Diffie-Hellman e
 *   **Backend Integration:** The DZH App collects both the local **Challenge** and the received **Auth Code**. These are transmitted to the DZH Backend, which performs the final cryptographic verification to grant a session token.
 
 ### 5. Production Readiness Checklist
+*   **AGP Compatibility:** Project downgraded to AGP 8.12.2 for infrastructure compatibility.
 *   **Signature Hash Update:** Replace the hardcoded debug SHA-256 hash in `ChallengeService.kt` with the official TMRW release certificate hash.
 *   **Signing Configuration:** Configure the `signingConfigs` block in `app/build.gradle.kts` with the production keystore.
 *   **Proguard Rules:** Ensure that the AIDL interfaces and cryptographic classes are excluded from obfuscation to maintain compatibility between apps.

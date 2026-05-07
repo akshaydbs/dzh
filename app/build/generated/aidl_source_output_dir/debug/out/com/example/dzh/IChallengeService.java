@@ -1,10 +1,6 @@
 /*
  * This file is auto-generated.  DO NOT MODIFY.
- * Using: /Users/himani/Library/Android/sdk/build-tools/36.0.0/aidl -p/Users/himani/Library/Android/sdk/platforms/android-36.1/framework.aidl -o/Users/himani/AndroidStudioProjects/DZH/app/build/generated/aidl_source_output_dir/debug/out -I/Users/himani/AndroidStudioProjects/DZH/app/src/main/aidl -I/Users/himani/AndroidStudioProjects/DZH/app/src/debug/aidl -I/Users/himani/.gradle/caches/9.3.1/transforms/209e6b03e6f26e22f8569385875c48d0/transformed/core-1.10.1/aidl -I/Users/himani/.gradle/caches/9.3.1/transforms/69413e1a2d43f5a721e584523170633c/transformed/versionedparcelable-1.1.1/aidl -d/var/folders/d9/ch1629lj5h994k32b_qkmvqc0000gn/T/aidl4178531481053024310.d /Users/himani/AndroidStudioProjects/DZH/app/src/main/aidl/com/example/dzh/IChallengeService.aidl
- *
- * DO NOT CHECK THIS FILE INTO A CODE TREE (e.g. git, etc..).
- * ALWAYS GENERATE THIS FILE FROM UPDATED AIDL COMPILER
- * AS A BUILD INTERMEDIATE ONLY. THIS IS NOT SOURCE CODE.
+ * Using: /Users/himani/Library/Android/sdk/build-tools/35.0.0/aidl -p/Users/himani/Library/Android/sdk/platforms/android-36.1/framework.aidl -o/Users/himani/AndroidStudioProjects/DZH/app/build/generated/aidl_source_output_dir/debug/out -I/Users/himani/AndroidStudioProjects/DZH/app/src/main/aidl -I/Users/himani/AndroidStudioProjects/DZH/app/src/debug/aidl -I/Users/himani/.gradle/caches/9.3.1/transforms/930c7d7a008b9b2595e95d51f91621b9/transformed/core-1.10.1/aidl -I/Users/himani/.gradle/caches/9.3.1/transforms/8902c57952c98f75164e75853c874af1/transformed/versionedparcelable-1.1.1/aidl -d/var/folders/d9/ch1629lj5h994k32b_qkmvqc0000gn/T/aidl15044213986072436786.d /Users/himani/AndroidStudioProjects/DZH/app/src/main/aidl/com/example/dzh/IChallengeService.aidl
  */
 package com.example.dzh;
 public interface IChallengeService extends android.os.IInterface
@@ -31,7 +27,7 @@ public interface IChallengeService extends android.os.IInterface
   /** Local-side IPC implementation stub class. */
   public static abstract class Stub extends android.os.Binder implements com.example.dzh.IChallengeService
   {
-    /** Construct the stub and attach it to the interface. */
+    /** Construct the stub at attach it to the interface. */
     @SuppressWarnings("this-escape")
     public Stub()
     {
